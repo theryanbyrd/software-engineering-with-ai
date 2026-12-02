@@ -24,7 +24,7 @@ Standard postmortem templates ask "what happened, what's the root cause, what's 
 - Which of the seven slop signatures was present that should have been caught?
 - Which of the four DeepSet failure categories does this match?
 - What in the harness, if it had existed, would have prevented this?
-- Did the human reviewer attest to having read every line — and if yes, what was missed?
+- Which review tier did the change get (Ch 22 §22.4), did the tier match the actual risk, and who attested they could defend it? What was missed, and which layer should have caught it?
 - Was the change in scope?
 
 ## Editorial stance

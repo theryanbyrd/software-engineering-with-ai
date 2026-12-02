@@ -17,9 +17,11 @@ information requirements, verify deterministically), which outlasts any single m
 | [`independent-verification.md`](independent-verification.md) | Checking "is it done?" without trusting self-assessment | Ch 2 §2.1a, Ch 7, Ch 8 |
 | [`slop-review.md`](slop-review.md) | First-pass review for the seven slop signatures | Ch 2, Ch 22 |
 | [`task-decomposition.md`](task-decomposition.md) | Splitting a feature into parallel issues | Ch 20 |
+| [`critical-thinking.md`](critical-thinking.md) | Staying answerable for agent output: hypothesis-first, decisions-and-assumptions, change report with quiz, evidence before summary, did-I-miss-anything, interview-me, counter-argument | Ch 2.5, Ch 8 §8.4, Ch 19 §19.4, Ch 21 §21.1 |
 
-> **Hard rule across all patterns (Ch 2 §2.4):** never ship without a human reading the
-> diff. These patterns produce drafts and signals, not merges.
+> **Hard rule across all patterns (Ch 2 §2.4, book v37):** never ship what you can't defend
+> to the person who has to maintain it. How deeply a human reads a change is set by its risk
+> (Ch 22 §22.4); answerability is not. These patterns produce drafts and signals, not merges.
 
 Contributions welcome — follow the shape of the existing files (when-to-use, template,
 references) and cite the relevant chapter.

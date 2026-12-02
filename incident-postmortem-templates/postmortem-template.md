@@ -96,15 +96,17 @@ Which of the four does this match? See [`failure-categorization-guide.md`](failu
 
 | Field | Value |
 |---|---|
-| Did the human reviewer attest to having read every line of the diff? | Y / N |
+| Review tier the change received (Ch 22 §22.4) | author-only / one / two |
+| Did the tier match the actual risk? | Y / N |
+| Who attested they could defend the change? | @handle |
 | Reviewer | @handle |
 | Time spent in review (estimated) | ___ minutes |
 | Was the diff size appropriate to the issue scope? | Y / N |
 
-> If the reviewer attested to having read every line and still missed the bug:
+> If the change was reviewed at its tier and the bug still shipped:
 > - What specifically did they miss?
 > - Why was it missable? (subtle pattern, hidden in unrelated change, missing context)
-> - What review discipline would have caught it?
+> - Which layer of the review ladder should have caught it, and what change makes it catch it next time?
 
 ### Was the change in scope?
 
