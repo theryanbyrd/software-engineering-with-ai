@@ -50,10 +50,11 @@ Print this. Train every reviewer to recognize all seven on sight (Ch 2 §2.2). A
 
 ## Non-negotiable countermeasures (Ch 2 §2.4)
 
-- [ ] **Always review the code. Always.** No exception, no tier, no autonomy level. The
-  discipline of reading every line your name is on protects everything else.
+- [ ] **Never ship what you can't defend.** The one rule with no exception, no tier, no
+  autonomy level: never ship a change you could not defend to the person who has to
+  maintain it. Review depth is set by risk (Ch 22 §22.4); answerability is not.
 - [ ] **Make the author the first reviewer.** Definition of done includes "author can
-  explain every line of the diff." If they can't, reject without further review.
+  explain and defend every change in the diff." If they can't, reject without further review.
 - [ ] **Block oversized AI PRs by policy.** Hard cap ~400–600 lines / ~8–10 files unless
   explicitly approved.
 - [ ] **Use a read-only AI reviewer as a second opinion, not a substitute.** A `/review`

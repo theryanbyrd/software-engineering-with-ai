@@ -12,7 +12,20 @@ Copy into `.github/PULL_REQUEST_TEMPLATE.md` (or your platform's equivalent).
 - [ ] Tier (T1 / T2 / T3): _____
 - [ ] AI authorship: human-only | AI-assisted | AI-authored-reviewed | AI-authored-unreviewed (last is forbidden)
 - [ ] Model used (if AI-assisted/authored): _____
-- [ ] Author can explain every line of the diff
+- [ ] Author can explain and defend every change in the diff to the person who will maintain it (Ch 2 §2.4)
+- [ ] Review tier (Ch 22 §22.4): author-only | one reviewer | two reviewers
+
+## Decisions and assumptions (agent-drafted, human-confirmed — Ch 21 §21.1)
+- Defaults chosen: _____
+- Scoped out: _____
+- Requirements reinterpreted: _____
+- Assumptions about the environment: _____
+
+## Evidence
+<!-- Link the command output, screenshot, or trace that shows it works. Link it, don't describe it. -->
+
+## How to revert
+<!-- The exact step: revert this PR / flip flag X off / revert + manual cleanup of Y -->
 
 ## Linked issue
 <!-- Link to the agent-ready issue (Appendix C) -->

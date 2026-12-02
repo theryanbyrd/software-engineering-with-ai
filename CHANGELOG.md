@@ -1,5 +1,21 @@
 # Changelog
 
+## Unreleased — Sync to book *revised v37* (December 2026)
+
+Book v37 replaces "read every line" with **answerability** as the one rule with no exception:
+never ship what you can't defend to the person who has to maintain it, with review depth set by
+risk (Ch 2 §2.4, Ch 22 §22.4). It also adds Chapter 2.5 (cognitive surrender) and §8.4 (what a
+green check proves).
+
+### Added
+- `prompts/critical-thinking.md` (Appendix J; Ch 2.5, 8.4, 19.4, 21.1): hypothesis-first, decisions-and-assumptions, change report with quiz, evidence before summary, did-I-miss-anything, interview-me, counter-argument.
+
+### Changed — answerability replaces "read every line"
+- `templates/pr-template.md`: defend-every-change attestation, review tier, new Decisions-and-assumptions, Evidence, and How-to-revert blocks.
+- `checklists/code-smells.md`, `code-review-craft-workshop/reviewer-cheatsheet.md`: countermeasures reworded to answerability; spot-quiz added.
+- `incident-postmortem-templates/`: reviewer-attestation fields now ask which review tier the change got, whether it matched the risk, and which layer should have caught the bug.
+- `prompts/README.md`: hard rule restated; new pattern listed.
+
 ## Unreleased — Sync to book *revised v15*
 
 ### Added — Worked example (Ch 47)

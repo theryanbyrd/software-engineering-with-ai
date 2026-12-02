@@ -21,7 +21,7 @@ Print this. Tape it next to your monitor. Re-read it the first three months afte
 ## The Four Red Flags (Ch 22)
 
 1. **PR not tagged `[AI-authored]` when the author used AI.** Per Ch 2 §2.4, the tag is the discipline that makes the rest of this work. No tag, no merge.
-2. **Author can't explain a line.** Per Ch 2 §2.4 — "definition of done includes 'author can explain every line of the diff.'" If they can't, reject without further review.
+2. **Author can't explain or defend a change.** Per Ch 2 §2.4 — "definition of done includes 'author can explain and defend every change in the diff.'" If they can't, reject without further review. Spot-quiz: pick three lines at random and ask (Ch 22 §22.2).
 3. **CI green, but tests look too clean.** Per Ch 2 §2.5 — "a passing test suite that looks too clean is a red flag." Read the assertions; don't trust the green check.
 4. **Diff > 400 lines / > 10 files without prior approval.** Per Ch 2 §2.4 — hard cap. Split it before review.
 
